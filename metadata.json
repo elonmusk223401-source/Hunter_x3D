@@ -1,0 +1,6 @@
+{
+  "name": "Juwoon A.S.",
+  "description": "Official artist portfolio app of Juwoon A.S. (Avishruti Sarma) - Assamese folk-fusion singer and multi-instrumentalist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
